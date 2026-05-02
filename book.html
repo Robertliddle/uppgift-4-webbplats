@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotell Silver Crown</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div>
+        <nav>
+            <a href="index.html">WELCOME</a>
+            <a href="book.html">BOOK NOW</a>
+            <a href="find.html">FIND US</a>
+            <a href="attractions.html">ATTRACTIONS</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </div>
+</header>
+
+<div class="one-box-contact2">
+    <p>
+        <strong>Book your stay with us!</strong><br><br>
+
+We are delighted to welcome you to Silver Crown Hotel. Booking your stay with us is quick and easy.
+
+Simply fill out the booking form with your details, choose your preferred room type, and submit your request. Once your booking is received, our team will confirm it as soon as possible.
+
+If you need any assistance during the booking process, feel free to contact us through our chatbot, email, or phone.
+
+We look forward to welcoming you and making your stay a comfortable and memorable experience.
+
+<br><br>
+
+Please fill out the form down below!</p> 
+
+
+</div>
+
+<form class="form-container" onsubmit="book(event)">
+    
+    <div class="form-left">
+
+        <label for="Firstname">Firstname</label>
+        <input type="text" id="Firstname" required>
+
+        <label for="Lastname">Lastname</label>
+        <input type="text" id="Lastname" required>
+
+        <label for="Contact">Contact</label>
+        <input type="text" id="Contact" required>
+        
+        <select name="alternative" id="alternative" required>
+            <option value="">Choose an alternative</option>
+            <option value="Singlebed">Single bed</option>
+            <option value="Doublebed">Double bed</option>
+            <option value="Familyroom">Family room 4 beds</option>
+            <option value="Suite">Junior suite</option>
+        </select>
+    </div>
+    <input type="submit" value="BOOK NOW">
+</form>
+
+        
+
+        <script>
+            function book(event) { // EVENT
+                event.preventDefault(); // Stoppar reload på sidan. 
+                alert("Your booking is confirmed!") // POP up meddelande
+                event.target.reset(); // tömmer när du har tryckt på book now. (Bokningen har skickats med andra ord.)
+            }
+        </script>
+
+<footer>If you have any questions regarding booking or how to find us. Please visit our contact tab!</footer>
+
+</body>
+</html>
+

@@ -1,0 +1,187 @@
+form {
+    margin-top: 10px;
+}
+
+.form-container {
+    margin-top: 60px;
+}
+
+.form-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+body { 
+    background-color: rgb(43, 30, 28);
+    font-family: 'Playfair display', serif;
+    padding: 0;
+    margin: 0;
+}
+
+
+header {
+    text-align: center;
+    padding: 10px;
+    font-size: x-large;
+}
+
+nav a {
+    color: white;
+    font-family: 'Playfair display', serif;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: #110d0d;
+}
+
+nav a:hover {
+    color: rgb(47, 173, 173);
+    cursor: pointer;
+}
+
+iframe {
+    margin: 40px auto;
+    display: block;
+    width: 70%;
+    height: 350px;
+}
+
+.bildrad {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.bildrad img{
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+}
+
+select {
+    width: 80%;
+    max-width: 428px;
+    display: block;
+    font-size: 1.2rem;
+    padding: 12px;
+    margin: 10px auto;
+    font-family: 'Playfair Display', serif;
+    
+}
+
+#Firstname {
+    width: 80%;
+    max-width: 400px;
+    display: block;
+    font-size: 1.2rem;
+    padding: 12px;
+    margin: 10px auto;
+    font-family: 'Playfair Display', serif;
+}
+
+#Lastname {
+    width: 80%;
+    max-width: 400px;
+    font-size: 1.2rem;
+    padding: 12px;
+    display: block;
+    margin: 10px auto;
+    font-family: 'Playfair Display', serif;
+}
+
+#Contact {
+    width: 80%;
+    max-width: 400px;
+    display: block;
+    font-size: 1.2rem;
+    padding: 12px;
+    margin: 10px auto;
+    font-family: 'Playfair Display', serif;
+}
+
+input[type="submit"]{
+    width: 80%;
+    max-width: 400px;
+    display: block;
+    margin: 10px auto;
+    font-size: 1.2rem;
+    padding: 12px;
+    font-family: 'Playfair Display', serif;
+}
+
+.call-button, .email-button, .chatbot-button {
+  width: 80%;
+    max-width: 400px;
+    display: block;
+    font-size: 1.2rem;
+    padding: 12px;
+    margin: 10px auto;
+    font-family: 'Playfair Display', serif;
+}
+
+.single-box {
+    border: 1px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    font-family: 'Playfair Display', serif;
+    border-radius: 10px;
+}
+
+.two-boxes textarea {
+    resize: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    margin: 50px auto;
+    display: block;
+    width: 55%;
+    height: 270px;
+    font-family: 'Playfair Display', serif;
+    border-radius: 12px;
+}
+
+footer {
+    color: white;
+    margin-top: 50px;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: #110d0d;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.one-box-contact textarea {
+    resize: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    margin: 80px auto;
+    display: block;
+    width: 55%;
+    height: 280px;
+    font-family: 'Playfair Display', serif;
+    border-radius: 15px;
+}
+
+.one-box-contact2 {
+    border: 1px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    font-family: 'Playfair Display', serif;
+    border-radius: 10px;
+}

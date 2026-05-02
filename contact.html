@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotell Silver Crown</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div>
+        <nav>
+            <a href="index.html">WELCOME</a>
+            <a href="book.html">BOOK NOW</a>
+            <a href="find.html">FIND US</a>
+            <a href="attractions.html">ATTRACTIONS</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </div>
+</header>
+
+<div class="one-box-contact">
+    <textarea readonly>If you need any assistance with your booking or have any questions, 
+please feel free to contact us. Our team is here to help you and ensure you have the best possible experience.
+
+Availability:
+
+Chatbot: Available 24/7
+Phone (Telephone Opening Hours):
+Monday–Friday: 08:00–20:00
+Saturday: 09:00–18:00
+Sunday: 10:00–16:00
+Email: We respond as quickly as possible during our working hours.
+
+Thank you for choosing Silver Crown Hotel. We look forward to assisting you!</textarea>
+</div>
+
+<form class="contact" onsubmit="callus(event)">
+    <button type="submit" class="call-button">CALL US</button>
+    </form>
+
+        <script>
+            function callus(event) { // EVENT
+                event.preventDefault(); // Stoppar reload på sidan. 
+                alert("Our phone number is +46 XXX XXX XXX. Please be mindful of our opening hours!"); // POP up meddelande
+                event.target.reset(); // tömmer när du har tryckt på book now. (telefonnummer kommer upp.)
+            }
+        </script>
+   
+   <form class="email" onsubmit="emailus(event)">
+    <button type="submit" class="email-button">EMAIL US</button>
+    </form>
+
+        <script>
+            function emailus(event) { // EVENT
+                event.preventDefault(); // Stoppar reload på sidan. 
+                alert("You can reach us at: info@hotel.com"); // POP up meddelande
+                event.target.reset(); // tömmer när du har tryckt på book now. (telefonnummer kommer upp.)
+            }
+        </script>
+
+           <form class="chatbot" onsubmit="chatnow(event)">
+    <button type="submit" class="chatbot-button">CHAT NOW</button>
+    </form>
+
+        <script>
+            function chatnow(event) { // EVENT
+                event.preventDefault(); // Stoppar reload på sidan. 
+                alert("Hi, welcome to our chatbot! How can i help you today?"); // POP up meddelande
+                event.target.reset(); // tömmer när du har tryckt på book now. (telefonnummer kommer upp.)
+            }
+        </script>
+
+</body>
+</html>
